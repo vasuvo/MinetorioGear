@@ -1,0 +1,9 @@
+name: MinetorioGear
+version: "${version}"
+main: io.vasuvo.minetoriogear.MinetorioGearPlugin
+api-version: "26.3"
+description: Makes Minetorio's assemblers and crafters accept tools and weapons crafted with ValhallaMMO.
+authors: [vasuvo]
+website: https://github.com/vasuvo/MinetorioGear
+depend: [Minetorio]
+softdepend: [ValhallaMMO]
